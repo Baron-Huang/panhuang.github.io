@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:28:50Z",
+  "updatedAt": "2026-11-30T15:37:33Z",
   "papers": [
     {
       "id": "V_7bX4QAAAAJ:ZuybSZzF8UAC",
@@ -156,7 +156,7 @@
       "year": "2023"
     },
     {
-      "id": "V_7bX4QAAAAJ:dQ2og3OwTAUC",
+      "id": "V_7bX4QAAAAJ:JQOojiI6XY0C",
       "title": "Breast tumor grading network based on adaptive fusion and microscopic imaging",
       "authors": "P Huang, P He, X Yang, J Luo, H Xiao, S Tian, P Feng",
       "venue": "Opto-Electronic Engineering 50 (1), 220158-1-220158-13, 2023",
@@ -191,7 +191,7 @@
       "year": "2023"
     },
     {
-      "id": "V_7bX4QAAAAJ:hkOj_22Ku90C",
+      "id": "V_7bX4QAAAAJ:UHK10RUVsp4C",
       "title": "\u57fa\u4e8e\u81ea\u9002\u5e94\u878d\u5408\u548c\u663e\u5fae\u6210\u50cf\u7684\u4e73\u817a\u80bf\u7624\u5206\u7ea7\u7f51\u7edc",
       "authors": "\u9ec4\u76fc\uff0c \u4f55\u9e4f\uff0c \u6768\u5174\uff0c \u7f57\u5bb6\u6d0b\uff0c \u8096\u534e\u4eae\uff0c \u7530\u7d20\u5764\uff0c \u51af\u9e4f",
       "venue": "\u5149\u7535\u5de5\u7a0b 50 (1), 220158-1-220158-13, 2022",
@@ -310,5 +310,22 @@
       "year": "2020"
     }
   ],
-  "news": []
+  "news": [
+    {
+      "id": "V_7bX4QAAAAJ:JQOojiI6XY0C",
+      "title": "Breast tumor grading network based on adaptive fusion and microscopic imaging",
+      "authors": "P Huang, P He, X Yang, J Luo, H Xiao, S Tian, P Feng",
+      "venue": "Opto-Electronic Engineering 50 (1), 220158-1-220158-13, 2023",
+      "year": "2023",
+      "detectedAt": "2026-11-30T15:37:33Z"
+    },
+    {
+      "id": "V_7bX4QAAAAJ:UHK10RUVsp4C",
+      "title": "\u57fa\u4e8e\u81ea\u9002\u5e94\u878d\u5408\u548c\u663e\u5fae\u6210\u50cf\u7684\u4e73\u817a\u80bf\u7624\u5206\u7ea7\u7f51\u7edc",
+      "authors": "\u9ec4\u76fc\uff0c \u4f55\u9e4f\uff0c \u6768\u5174\uff0c \u7f57\u5bb6\u6d0b\uff0c \u8096\u534e\u4eae\uff0c \u7530\u7d20\u5764\uff0c \u51af\u9e4f",
+      "venue": "\u5149\u7535\u5de5\u7a0b 50 (1), 220158-1-220158-13, 2022",
+      "year": "2022",
+      "detectedAt": "2026-11-30T15:37:33Z"
+    }
+  ]
 }
