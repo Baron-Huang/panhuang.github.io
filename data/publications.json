@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-27T11:13:36Z",
+  "updatedAt": "2026-12-28T13:17:18Z",
   "papers": [
+    {
+      "id": "V_7bX4QAAAAJ:eq2jaN3J8jMC",
+      "title": "High-level medical semantic adaptation via an intelligent communication mixture-of-experts for medical image segmentation",
+      "authors": "X Zhang, P Huang, Z Yuan, S Tian, H Chen, P Feng",
+      "venue": "Displays 96, 103677, 2027",
+      "year": "2027"
+    },
     {
       "id": "V_7bX4QAAAAJ:ZuybSZzF8UAC",
       "title": "Positive Semi-definite Group-Aware Instance Disentangled Learning for WSI Representation",
@@ -13,13 +20,6 @@
       "title": "Prototype Instance-semantic Disentanglement with Low-rank Regularized Subspace Clustering for WSIs Explainable Recognition",
       "authors": "C Li, P Huang*",
       "venue": "International Conference on Medical Image Computing and Computer-Assisted \u2026, 2026",
-      "year": "2026"
-    },
-    {
-      "id": "V_7bX4QAAAAJ:eq2jaN3J8jMC",
-      "title": "High-level medical semantic adaptation via an intelligent communication mixture-of-experts for medical image segmentation",
-      "authors": "X Zhang, P Huang, Z Yuan, S Tian, H Chen, P Feng",
-      "venue": "Displays, 103677, 2026",
       "year": "2026"
     },
     {
